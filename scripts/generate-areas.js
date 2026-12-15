@@ -122,11 +122,11 @@ function header() {
   return `<header>
   <div class="nav">
     <a class="logo" href="/"><span class="logo-mark">성</span>성공적인 창업</a>
-    <a class="nav-cta" href="/#apply">온라인 설치 문의</a>
+    <a class="nav-cta" href="tel:01068321994">010-6832-1994</a>
   </div>
 </header>
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="/#apply">설치 문의</a>
+  <a class="mobile-cta-call" href="tel:01068321994">☎ 전화 문의</a>
   <a class="mobile-cta-apply" href="/#apply">온라인 신청</a>
 </div>`;
 }
@@ -190,7 +190,7 @@ ${header()}
     <p>${esc(region.name)} ${esc(product.label)} 설치, 지금 바로 문의해보세요.</p>
     <div class="btns">
       <a class="btn-blue" href="/#apply">온라인 신청</a>
-      <a class="btn-outline" href="/#apply">설치 문의</a>
+      <a class="btn-outline" href="tel:01068321994">전화 상담</a>
     </div>
   </div>
 ${faqMini()}
@@ -262,7 +262,7 @@ ${header()}
     <p>${esc(district_)} ${esc(product.label)} 설치, 지금 바로 문의해보세요.</p>
     <div class="btns">
       <a class="btn-blue" href="/#apply">온라인 신청</a>
-      <a class="btn-outline" href="/#apply">설치 문의</a>
+      <a class="btn-outline" href="tel:01068321994">전화 상담</a>
     </div>
   </div>
 ${faqMini()}
