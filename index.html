@@ -1152,10 +1152,10 @@
     const subject = `[온라인 설치 신청] ${biz} - ${region}`;
     const body = `업종: ${biz}\n지역: ${region}\n대표자번호: ${phone}\n사업자번호: ${bizNum}\n가게주소: ${address}\n필요한 물품: ${items}`;
 
-    fetch('https://script.google.com/macros/s/AKfycbwOqTTLkqZ_frFyT6N0QcjYZT3jsG0puhq9wRmrQSPxhFgn0fXET3AoGVj4PiHMNHcg/exec', {
-      method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
-      body: JSON.stringify({ site: '성공적인 창업', name: biz, phone: phone, grade: region, subject: items, message: `[사업자번호: ${bizNum}] 주소: ${address}` })
-    }).catch(() => {});
+    fetch('https://script.google.com/macros/s/AKfycbznAb0ZOODlNp-ckR5fvkqtVQijwuJ9Gl0G4KxDrfp-K7zM4fcfMMp5qDhAbwNkvYQG/exec', {
+    method: 'POST', mode: 'no-cors',
+    body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','성공적인 창업');p.set('_form','상담신청');p.set('업종',o.name||'');p.set('연락처',o.phone||'');p.set('지역',o.grade||'');p.set('필요물품',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '성공적인 창업', name: biz, phone: phone, grade: region, subject: items, message: `[사업자번호: ${bizNum}] 주소: ${address}` })
+  }).catch(() => {});
 
     // window.open must fire synchronously from the click handler, or browsers
     // treat it as a blocked popup instead of a user-initiated action.
