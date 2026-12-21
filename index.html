@@ -347,20 +347,64 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/fix.css?v=20261217f">
+<style id="nh">
+  .nh-sec{padding:84px 0}
+  .nh-alt{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .nh-info{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .nh-info .box{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .nh-info h3{font-size:18px;margin-bottom:12px;color:var(--ink)}
+  .nh-info ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+  .nh-info li{font-size:14.5px;color:var(--slate);padding-left:20px;position:relative}
+  .nh-info li::before{content:'';position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+  .nh-info li b{color:var(--ink)}
+  .nh-line{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .nh-line a{display:flex;flex-direction:column;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;color:inherit;transition:border-color .15s ease,transform .15s ease}
+  .nh-line a:hover{border-color:var(--blue);transform:translateY(-3px)}
+  .nh-line img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#eef1f8}
+  .nh-line .b{padding:20px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .nh-line .tag{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.04em}
+  .nh-line h3{font-size:19px;color:var(--ink)}
+  .nh-line p{font-size:14px;color:var(--slate);line-height:1.65}
+  .nh-line .go{margin-top:auto;font-weight:700;font-size:14px;color:var(--blue)}
+  .nh-ind{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .nh-ind div{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px}
+  .nh-ind .e{font-size:26px}
+  .nh-ind h3{font-size:17px;color:var(--ink);margin:8px 0 6px}
+  .nh-ind p{font-size:13.5px;color:var(--slate);line-height:1.65}
+  .nh-ind .rec{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--blue);background:#eef3ff;border-radius:999px;padding:4px 10px}
+  .ph{background:var(--ink);color:#fff;padding:64px 0 56px}
+  .ph .crumb{font-size:13px;color:#9aa6c2;margin-bottom:14px}
+  .ph .crumb a{color:#c9d3ea}
+  .ph h1{font-size:38px;line-height:1.3;margin-bottom:14px;color:#fff}
+  .ph p{font-size:16px;color:#c9d3ea;max-width:640px;line-height:1.75}
+  .ph .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .ph .acts a{display:inline-flex;padding:14px 24px;border-radius:999px;font-weight:700;background:var(--blue);color:#fff}
+  .ph .acts a.g{background:transparent;border:1px solid #5b6a8e}
+  .guide{width:100%;border-collapse:collapse;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .guide th,.guide td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:14.5px;vertical-align:top}
+  .guide th{background:#eef3ff;color:var(--ink);width:42%}
+  .guide td{color:var(--slate)}
+  .guide td b{color:var(--ink)}
+  .more-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .more-links a{padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);font-size:14px;font-weight:600;color:var(--ink)}
+  @media(max-width:900px){.nh-info,.nh-line,.nh-ind{grid-template-columns:1fr}.nh-sec{padding:60px 0}.ph h1{font-size:29px}}
+  @media(min-width:600px) and (max-width:900px){.nh-line,.nh-ind{grid-template-columns:1fr 1fr}}
+  @media(min-width:901px) and (max-width:1100px){.nav-links{gap:13px;font-size:13px}.logo{font-size:16px}}
+</style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#hero"><span class="logo-mark">성</span>성공적인 창업</a>
+    <a class="logo" href="/"><span class="logo-mark">성</span>성공적인 창업</a>
     <nav class="nav-links">
-      <a href="#products">단말기·POS·키오스크</a>
-      <a href="#process">신청 절차·서류</a>
-      <a href="#apply">온라인 신청</a>
-      <a href="#gallery">설치 사진</a>
-      <a href="#faq">FAQ</a>
-      <a href="#news">창업 뉴스</a>
-      <a href="#areas">서비스 지역</a>
+      <a href="/#areas">서비스 지역</a>
+      <a href="/product/card-terminal.html">카드단말기</a>
+      <a href="/product/pos.html">포스(POS)</a>
+      <a href="/product/kiosk.html">키오스크</a>
+      <a href="/#process">신청 절차·서류</a>
+      <a href="/#gallery">설치 사진</a>
+      <a href="/#news">창업 뉴스</a>
       <a href="https://vendmachine.co.kr/" target="_blank" rel="noopener">무인 자판기</a>
     </nav>
     <div style="display:flex; align-items:center; gap:12px;">
@@ -371,13 +415,15 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav">
-    <a href="#products">단말기·POS·키오스크</a>
-    <a href="#process">신청 절차·서류</a>
-    <a href="#apply">온라인 신청</a>
-    <a href="#gallery">설치 사진</a>
-    <a href="#faq">FAQ</a>
-    <a href="#news">창업 뉴스</a>
-    <a href="#areas">서비스 지역</a>
+    <a href="/#areas">서비스 지역</a>
+    <a href="/product/card-terminal.html">카드단말기</a>
+    <a href="/product/pos.html">포스(POS)</a>
+    <a href="/product/kiosk.html">키오스크</a>
+    <a href="/#process">신청 절차·서류</a>
+    <a href="/#gallery">설치 사진</a>
+    <a href="/#news">창업 뉴스</a>
+    <a href="/#apply">온라인 신청</a>
+    <a href="/#faq">FAQ</a>
     <a href="https://vendmachine.co.kr/" target="_blank" rel="noopener">무인 자판기</a>
   </nav>
 </header>
@@ -394,7 +440,28 @@
     <p>카드단말기·POS·키오스크 설치업체 성공적인 창업이 당일 A/S부터 매장 무료 홍보까지, 신청부터 설치까지 처음부터 끝까지 함께합니다.</p>
     <div class="hero-actions">
       <a class="btn-primary" href="tel:01068321994">전화로 설치 문의하기</a>
-      <a class="btn-ghost" href="#products">제품 라인업 보기</a>
+      <a class="btn-ghost" href="#products">무엇을 설치할까요</a>
+    </div>
+  </div>
+</section>
+
+<section class="nh-sec" id="service">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">SERVICE INFO</div><h2>전국 서비스 안내</h2><p>어디서, 무엇을, 어떻게 설치해 드리는지 먼저 확인하세요.</p></div>
+    <div class="nh-info">
+      <div class="box"><h3>🗺️ 서비스 지역 · 운영</h3><ul><li><b>전국 설치 상담</b> — 시·군·구별 안내는 아래 서비스 지역에서</li><li><b>당일 A/S</b> — 주중·주말 관계없이 문제가 생기면 당일 대응</li><li><b>매장 무료 홍보</b> — 설치 매장 대상, 별도 비용 없음</li><li><b>설치비·관리비·위약금·신청비 없음</b></li></ul></div>
+      <div class="box"><h3>💳 취급 제품 · 결제 수단</h3><ul><li><b>유선 카드단말기</b> — 2인치·3인치(포스 연동형)</li><li><b>무선·블루투스 단말기</b> — 배달·출장·테이블 결제</li><li><b>포스(POS)</b> — 탁상형 터치 포스, 금전함 포함 세트</li><li><b>알뜰 키오스크</b> — 무인 포스 겸용, 현금 결제 가능</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="nh-sec nh-alt" id="products">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">LINEUP</div><h2>무엇을 설치할까요?</h2><p>제품을 누르면 사양과 고르는 기준을 자세히 볼 수 있어요.</p></div>
+    <div class="nh-line">
+      <a href="/product/card-terminal.html"><img src="/images/products/kis-1421.jpg" alt="카드단말기" loading="lazy"><span class="b"><span class="tag">CARD TERMINAL · 4종</span><h3>카드단말기</h3><p>카운터용 2인치·3인치 유선, 배달·출장용 무선·블루투스까지.</p><span class="go">카드단말기 보기 →</span></span></a>
+      <a href="/product/pos.html"><img src="/images/products/toss-pos.jpg" alt="포스" loading="lazy"><span class="b"><span class="tag">POS · 2종</span><h3>포스(POS)</h3><p>좁은 카운터용 탁상형 터치 포스, 금전함까지 갖춘 포스 세트.</p><span class="go">포스 보기 →</span></span></a>
+      <a href="/product/kiosk.html"><img src="/images/products/kiosk.jpg" alt="키오스크" loading="lazy"><span class="b"><span class="tag">KIOSK</span><h3>알뜰 키오스크</h3><p>한 대로 무인 포스 겸 키오스크, 1인 운영·무인 매장에.</p><span class="go">키오스크 보기 →</span></span></a>
     </div>
   </div>
 </section>
@@ -441,177 +508,21 @@
   </div>
 </section>
 
-<section id="products" style="background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+<!--새홈-->
+<section class="nh-sec" id="industries">
   <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">PRODUCT LINEUP</div>
-      <h2>매장 상황에 맞는 단말기를<br>골라보세요</h2>
-      <p>* 아래 제품 사양은 제조사 자료 기준이며, 정확한 최신 사양은 상담 시 다시 안내해드립니다.</p>
-    </div>
-    <div class="product-grid">
-      <div class="product-card">
-        <div class="product-photo">
-          <img src="/images/products/kis-2200.jpg?v=20261014" alt="KIS-2200 2인치 카드단말기" loading="lazy">
-        </div>
-        <div class="product-body">
-          <div class="product-tag">KIS-2200</div>
-          <h3>2인치 프린터겸용 단말기</h3>
-          <ul class="spec-list">
-            <li>IC카드결제 (EMV Level 1, 2 인증)</li>
-            <li>이더넷 연결 기본 탑재</li>
-            <li>2인치 써멀 프린터 사용 (50mm 용지)</li>
-          </ul>
-          <div class="price-box">
-            <div class="price-lump"><span>일시불</span>320,000원</div>
-            <div class="price-install">3년 약정 월 9,900원</div>
-          </div>
-          <div class="pros-cons">
-            <div class="pro">장점: 아담한 디자인, 저렴한 가격대</div>
-            <div class="con">참고: 용지 사이즈가 작아 상세 영수증 출력에는 제한적일 수 있음</div>
-          </div>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-photo">
-          <img src="/images/products/kis-1421.jpg" alt="KIS-1421 3인치 카드단말기" loading="lazy">
-        </div>
-        <div class="product-body">
-          <div class="product-tag">KIS-1421</div>
-          <h3>3인치 단말기</h3>
-          <ul class="spec-list">
-            <li>4.3인치 터치스크린 컬러 LCD (480×272)</li>
-            <li>IC카드 / 마그네틱 카드 겸용</li>
-            <li>안드로이드 기반 CPU (Cortex-A9)</li>
-            <li>USB 2포트 지원 (USB A Type, Mini USB)</li>
-          </ul>
-          <div class="price-box">
-            <div class="price-lump"><span>일시불</span>350,000원</div>
-            <div class="price-install">3년 약정 월 11,000원</div>
-          </div>
-          <div class="pros-cons">
-            <div class="pro">장점: POS 연동 가능, 자동 매출 연동 가능</div>
-          </div>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-photo">
-          <img src="/images/products/toss-pos.jpg?v=20261014" alt="토스페이먼츠 포스 탁상형 터치스크린 결제기" loading="lazy">
-        </div>
-        <div class="product-body">
-          <div class="product-tag">토스페이먼츠 포스</div>
-          <h3>탁상형 터치스크린 결제기</h3>
-          <ul class="spec-list">
-            <li>탁상 스탠드형 터치스크린 결제 화면</li>
-            <li>카페·소형 매장에 적합한 컴팩트 디자인</li>
-          </ul>
-          <div class="price-box">
-            <div class="price-lump"><span>일시불</span>1,200,000원</div>
-            <div class="price-install">3년 약정 월 34,000원</div>
-          </div>
-          <div class="pros-cons">
-            <div class="pro">장점: 좁은 카운터에도 설치 용이, 1인 매장·사장님 혼자 운영하는 매장에도 적합</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="section-head" style="margin-top:48px;">
-      <div class="eyebrow">KIOSK</div>
-      <h2>알뜰 키오스크 장점</h2>
-    </div>
-    <div style="display:block; width:100%; max-width:520px; aspect-ratio:4/3; margin:0 auto 36px; border-radius:var(--radius); box-shadow:0 8px 24px rgba(0,0,0,0.08); background:linear-gradient(135deg,#eef1f8,#e2e6ee); overflow:hidden;">
-      <img src="/images/products/kiosk.jpg" alt="알뜰 키오스크 설치 사진" loading="lazy" style="width:100%; height:100%; object-fit:cover;">
-    </div>
-    <ul class="perk-list">
-      <li>저렴한 가격대의 알뜰 키오스크</li>
-      <li>한 대로 무인포스기 겸 키오스크로 동시 사용 가능</li>
-      <li>손님 화면과 사장님 포스 화면 분리</li>
-      <li>비좁은 공간에도 안성맞춤</li>
-      <li>인건비 절약 효과</li>
-      <li>현금 결제도 가능</li>
-      <li>셀프 결제 방식으로 24시간 무인창업 운영에도 활용 가능</li>
-    </ul>
-    <p style="text-align:center; margin-top:16px; font-size:13.5px; color:var(--slate);">전 세계 무인 상점 시장이 연 25%대로 성장할 것으로 전망되는 만큼, 알뜰 키오스크로 무인창업을 준비하신다면 지금이 좋은 시작점이 될 수 있습니다. 국내 무인점포 수도 소방청 통계 기준 6,300여 개를 넘어섰고, 최근에는 무인 아이스크림 매장 외에 반려동물용품 무인매장처럼 새로운 업종도 빠르게 늘고 있어, 어떤 업종이든 키오스크 한 대로 무인 운영을 시작해볼 수 있습니다.</p>
-    <div style="text-align:center; margin-top:36px;">
-      <a class="btn-primary" href="tel:01068321994" style="display:inline-flex; background:var(--blue); border-radius:999px; padding:15px 30px; color:#fff; font-weight:700;">키오스크 설치 문의하기</a>
+    <div class="section-head"><div class="eyebrow">BY INDUSTRY</div><h2>업종별로 이렇게 권해 드려요</h2><p>같은 단말기라도 업종마다 맞는 구성이 다릅니다. 가장 가까운 업종을 참고하시고, 정확한 구성은 상담 때 매장 상황을 듣고 정해 드립니다.</p></div>
+    <div class="nh-ind">
+      <div><span class="e">🍜</span><h3>음식점</h3><p>점심·저녁 피크에 주문이 몰리는 매장</p><span class="rec">추천: 포스 세트 + 키오스크</span></div>
+      <div><span class="e">☕</span><h3>카페·디저트</h3><p>카운터가 좁고 회전이 빠른 매장</p><span class="rec">추천: 탁상형 포스 + 3인치 단말기</span></div>
+      <div><span class="e">💇</span><h3>미용실·네일</h3><p>예약 손님 위주, 결제는 하루 몇 번</p><span class="rec">추천: 3인치 단말기 하나로 시작</span></div>
+      <div><span class="e">🛒</span><h3>소매·편의점</h3><p>현금 손님과 영수증 출력이 많은 매장</p><span class="rec">추천: 포스 세트(금전함·프린터 일체)</span></div>
+      <div><span class="e">🛵</span><h3>배달·출장</h3><p>매장 밖에서 결제하는 일이 많은 업종</p><span class="rec">추천: 무선 또는 블루투스 단말기</span></div>
+      <div><span class="e">🏪</span><h3>무인 매장</h3><p>사람 없이 24시간 운영하는 매장</p><span class="rec">추천: 키오스크 + 무인 자판기</span></div>
     </div>
   </div>
 </section>
-
-<div class="cta-strip"><a href="tel:01068321994">설치문의 010-6832-1994</a></div>
-
-<section id="pos-set">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">POS SET</div>
-      <h2>간결한 최신형 포스 세트</h2>
-    </div>
-    <div class="product-card" style="max-width:520px; margin:0 auto;">
-      <div class="product-photo">
-        <img src="/images/products/rsc-j600.jpg" alt="RSC-J600 POS 금전함 세트" loading="lazy">
-      </div>
-      <div class="product-body">
-        <div class="product-tag">RSC-J600</div>
-        <h3>POS + 금전함 + 2인치 단말기 + 롤지</h3>
-        <ul class="spec-list">
-          <li>무소음, 저발열 설계</li>
-          <li>튼튼한 하드웨어 구성</li>
-          <li>포스·금전함·프린터겸용 단말기·롤지 일체형 구성</li>
-        </ul>
-        <div class="price-box">
-          <div class="price-lump"><span>일시불</span>1,300,000원</div>
-          <div class="price-install">3년 약정 월 38,000원</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="wireless" style="background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">WIRELESS</div>
-      <h2>이동결제가 많으신 분을 위한<br>무선 카드단말기</h2>
-    </div>
-    <div class="product-grid">
-      <div class="product-card">
-        <div class="product-photo">
-          <img src="/images/products/lc-d300.jpg" alt="LC-D300 무선 카드단말기" loading="lazy">
-        </div>
-        <div class="product-body">
-          <div class="product-tag">LC-D300</div>
-          <h3>무선 단말기</h3>
-          <ul class="spec-list">
-            <li>3G/4G(LTE)·와이파이 지원</li>
-            <li>배터리 완충 시 종일 사용 가능</li>
-          </ul>
-          <div class="price-box">
-            <div class="price-lump"><span>일시불</span>130,000원</div>
-          </div>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-photo">
-          <img src="/images/products/kis-btr1100.jpg" alt="KIS-BTR 1100 블루투스 카드단말기" loading="lazy">
-        </div>
-        <div class="product-body">
-          <div class="product-tag">KIS-BTR 1100</div>
-          <h3>블루투스 단말기</h3>
-          <ul class="spec-list">
-            <li>스마트폰과 블루투스로 연결</li>
-            <li>별도 유심·인터넷 없이 사용 가능</li>
-            <li>부팅 속도 약 8초, 설치 간편</li>
-          </ul>
-          <div class="price-box">
-            <div class="price-lump"><span>일시불</span>90,000원</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="cta-strip"><a href="tel:01068321994">설치문의 010-6832-1994</a></div>
+<!--/새홈-->
 
 <section id="process">
   <div class="wrap">
